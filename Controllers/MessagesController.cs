@@ -6,6 +6,7 @@ namespace AspNet_Practice.Controllers
     {
         public IActionResult Index()
         {
+            ViewData["Message"] = "図書管理システムへようこそ";
             return View();
         }
     }
