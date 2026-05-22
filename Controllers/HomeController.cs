@@ -29,16 +29,5 @@ namespace AspNet_Practice.Controllers
             return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
         }
 
-        [HttpGet]
-        public IActionResult ShowIndexDirectly()
-        {
-            return View("Index");
-        }
-
-        [HttpGet]
-        public IActionResult RedirectToIndex()
-        {
-            return RedirectToAction(nameof(Index));
-        }
     }
 }
